@@ -1,0 +1,27 @@
+.mood-button {
+    display: inline block;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    background: #ffe066;
+    color: #333;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: sans-serif;
+}
+
+#mood-toggle:checked + .mood-button{
+    background-color: #ffe066;
+    color: #003f5c;
+}
+
+#mood-toggle:checked + .mood-button::before{
+    content:"Chill";
+}
+
+.mood-button::before{
+    content:"Happy";
+}
+
+#mood-toggle {
+    display: none;
+}

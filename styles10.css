@@ -1,0 +1,26 @@
+:root {
+
+    --darker-red:#b31714;
+    --light-yellow:#e8ff3a;
+}
+
+.button-container a{
+    width: 200px;
+    padding: 10px;
+    color: #ff00d4;
+    background: rgb(0, 208, 73);
+
+    border-radius: 10px;
+
+    -webkit-box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.6);
+    -moz-box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.6);
+    box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.6);
+
+    text-decoration: none;
+    transition: all 1.5 ease;
+}
+
+.button-container a:hover {
+    background: linear-gradient(to left, var(--darker-red),var(--light-yellow));
+    text-decoration: none;
+}
